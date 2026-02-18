@@ -1,0 +1,10 @@
+{
+    "tests": [
+      {
+        "name": "Test Basic Python Knowledge",
+        "run": "pytest tests/001_Basics/test_001_Basics.py",
+        "points": 10
+      }
+    ]
+  }
+  
